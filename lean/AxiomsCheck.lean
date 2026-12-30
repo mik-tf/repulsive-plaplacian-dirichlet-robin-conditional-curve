@@ -1,0 +1,8 @@
+import RepulsivePLaplacian
+
+#print axioms RepulsivePLaplacian.reflected_chord_domination
+#print axioms RepulsivePLaplacian.reflected_chord_domination_strict
+#print axioms RepulsivePLaplacian.p_prufer_drift_comparison
+#print axioms RepulsivePLaplacian.implicit_root_exists_unique
+#print axioms RepulsivePLaplacian.implicit_root_strict_mono_k
+#print axioms RepulsivePLaplacian.implicit_root_tendsto_top

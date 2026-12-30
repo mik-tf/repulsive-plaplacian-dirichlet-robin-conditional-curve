@@ -1,0 +1,25 @@
+=== 1. High-precision (50-digit) curve, monotonicity, and asymptotic checks ===
+Benchmark (p=3, A=1, k=4, j=2):
+  pi_3     = 2.4183991523122904675
+  F(4)     = 1.2402561495930748137
+  r_*      = 2.9278172609901989614
+  L_2^sup  = 3212.4906342217979944
+  residual = 6.9492e-50
+  50-digit monotonicity and bracketing checks PASSED (12 (p, j) families);
+  50-digit coarse large-k ceiling check PASSED (12 (p, j) families);
+  50-digit two-term O(k^{2-2p}) expansion check PASSED (p=2, alpha=1, j=2).
+
+=== 2. Theorem 1: Reflected p-sine domination |sin_p(rx)| <= r sin_p(x) ===
+  Checked 7960 interior points across p in {1.5,2,3,4}, j in {2,3}.
+  Max ratio |sin_p(rx)|/(r sin_p(x)) = 0.99999999 (repulsive x > pi_p/2 max = 0.99999999).
+
+=== 3. Barrier sharpness convergence H 1_{[0, b_H]} for p=3, alpha=1, k=4 (L1=128) ===
+  H=  500.0: b_H=0.852448 (b_*=0.689936), lam2=552.760289 (sup=3212.490634, gap=2659.7303)
+  H= 2000.0: b_H=0.790483 (b_*=0.689936), lam2=2038.551575 (sup=3212.490634, gap=1173.9391)
+  H=10000.0: b_H=0.748479 (b_*=0.689936), lam2=3160.235696 (sup=3212.490634, gap=52.2549)
+  H=25000.0: b_H=0.733043 (b_*=0.689936), lam2=3198.105725 (sup=3212.490634, gap=14.3849)
+
+=== 4. Random nonnegative potential test (0 violations across p in {1.5, 2, 3, 4}) ===
+  24 generated potential profiles across 2 indices (48 eigenvalue-ratio evaluations), all strictly below conditional supremum (max lam_j/lam_j^sup = 0.999894).
+
+ALL VERIFICATION CHECKS PASSED.

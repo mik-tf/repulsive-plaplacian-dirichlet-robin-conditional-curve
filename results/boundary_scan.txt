@@ -1,0 +1,23 @@
+# Adversarial Boundary-Hypothesis Scan Receipt
+
+Paper: repulsive-plaplacian-dirichlet-robin-conditional-curve
+Date: 2026-12-30
+Status: PASS
+
+## Theorem 1 (Reflected p-Sine Domination)
+- Hypothesis `r >= j >= 2` and `x in [0, j*pi_p/r]`:
+  - Boundary `x = 0`: both sides vanish (`0 <= 0`).
+  - Boundary `x = j*pi_p/r`: when `r > j`, `x < pi_p` so `|sin_p(rx)| = 0 < r sin_p(x)` (proved analytically in Section 3); when `r = j`, `x = pi_p` and both sides equal `0`. The weak closed-interval bound `[0, j*pi_p/r]` is formalized in Lean (`reflected_chord_domination`), and the strict interior inequality on `(0, j*pi_p/r)` for `r > 1` is formalized in Lean (`reflected_chord_domination_strict`).
+  - Domain sufficiency `x <= j*pi_p/r` and `r >= j`: for every `r > j` (including integers), continuity and strict inequality at `x = j*pi_p/r` preserve `|sin_p(rx)| <= r sin_p(x)` on a short neighborhood beyond `j*pi_p/r` (and for integer `r > j`, applying Theorem 1 with index `r` covers `[0, pi_p]`); at `x = pi_p`, failure occurs precisely for noninteger `r > j` (`|sin_p(r*pi_p)| > 0 = r sin_p(pi_p)`). When `0 < r < j`, the interval `[0, j*pi_p/r]` extends past `pi_p` where `r sin_p(x)` turns negative (while at `x = pi_p`, equality `0 = 0` holds for integer `r < j` and failure occurs for noninteger `r < j`). Thus `[0, j*pi_p/r]` is a sufficient uniform domain for all `r >= j`, without claiming maximality.
+  - Exponent boundary `p > 1`: analytic proof holds for each `p > 1`, and numerical checks cover `p in {1.5, 2, 3, 4}`; at `p = 1` the ODE becomes degenerate (outside scope).
+
+## Theorem 2 (Fixed-Ground Conditional Curve)
+- Hypothesis `L > lambda_1(0; alpha, p)`:
+  - Boundary `L = lambda_1(0; alpha, p)`: since `V >= 0` and `u_1 > 0` on `(0, 1]`, `lambda_1(V) = lambda_1(0)` holds if and only if `V = 0` a.e., giving the unique free eigenvalue `lambda_j(0) = L * r_*(k_{1,0}; alpha, p, j)^p` (equality holds only for `V = 0` at the threshold `L = lambda_1(0)`).
+  - Strict unattainment for `L > lambda_1(0)`: when `r > j`, the phase range `theta_1(x) in (0, j*pi_p/r)` yields strict chord domination on `(0, 1]`, and `L > lambda_1(0)` forces `V > 0` on a set of positive measure so the drift residual `g(x)` is strictly positive a.e. there, preventing equality `lambda_j(V) = L * r_*^p` for every `V in L^1_+([0, 1])` (while for `r <= j`, the root bracket `r_* > j` gives strict inequality immediately).
+  - Sign boundary `V >= 0`: equation (24) bounds `psi'(x)` from above (equivalently bounds `Fcal(x, psi(x))` from below); negative `V` reverses this subsolution inequality wherever domination is strict, so no negative-potential theorem follows.
+
+## Theorem 3 and Corollary 1 (Monotonicity, Asymptotics, and Dirichlet Jump)
+- Parameter boundary `alpha -> 0^+` (Neumann): for any fixed `k > 0`, `F(k) -> pi_p / 2` and `r_*(k) -> 2j - 1`; separately at the Neumann endpoint `alpha = 0`, the unrestricted ratio supremum `(2j - 1)^p` is attained uniquely at `V = 0`.
+- Parameter boundary `alpha = +infinity` (Dirichlet): for any fixed `k > 0`, `F(k) -> pi_p` and `r_*(k) -> j`; at the Dirichlet endpoint `alpha = +infinity`, the unrestricted ratio supremum drops discontinuously from `(2j - 1)^p` to `j^p`, attained uniquely at `V = 0`.
+- Slope sign reversal on the positive branch for attractive `alpha < 0`: on the positive-wavenumber branch `k > 0`, putting `a = |alpha|^{1/(p-1)}` and `F(s) = arctan_p(s/a)`, strict concavity gives `F(k) > k F'(k) > k F'(rk)` for `r > 1`, so `dG/dr > 0` and `dG/dk > 0`, giving `dr_*/dk < 0` on this branch (negative eigenvalues can also occur when `alpha < 0`, outside the repulsive scope treated here).

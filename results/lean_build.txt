@@ -1,0 +1,8 @@
+lake build: exit 0
+lake env leanchecker RepulsivePLaplacian.Basic: exit 0
+'RepulsivePLaplacian.reflected_chord_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepulsivePLaplacian.reflected_chord_domination_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepulsivePLaplacian.p_prufer_drift_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepulsivePLaplacian.implicit_root_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepulsivePLaplacian.implicit_root_strict_mono_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepulsivePLaplacian.implicit_root_tendsto_top' depends on axioms: [propext, Classical.choice, Quot.sound]

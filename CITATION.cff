@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using preferred-citation below."
+title: "Verification code and Lean 4 formalization for repulsive 1D p-Laplacian conditional ratio curves"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/repulsive-plaplacian-dirichlet-robin-conditional-curve"
+license: MIT
+keywords:
+  - p-Laplacian
+  - eigenvalue ratios
+  - Dirichlet-Robin boundary conditions
+  - Prufer phase
+  - spectral bounds
+  - Lean 4
+preferred-citation:
+  type: article
+  title: "Reflected p-Sine Domination and Sharp Conditional Eigenvalue Ratio Curves for the Repulsive Dirichlet-Robin 1D p-Laplacian with Nonnegative Potentials"
+  authors:
+    - family-names: Perreault
+      given-names: Michaël
+      orcid: "https://orcid.org/0009-0003-0017-7658"
+      affiliation: Independent researcher
+  year: 2026
+  version: "1.0"
+  license: CC-BY-4.0
+  notes: "Paper text and figures are licensed under CC BY 4.0; code and Lean proof library are MIT-licensed."

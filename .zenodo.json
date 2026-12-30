@@ -1,0 +1,31 @@
+{
+  "title": "Reflected p-Sine Domination and Sharp Conditional Eigenvalue Ratio Curves for the Repulsive Dirichlet-Robin 1D p-Laplacian with Nonnegative Potentials",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/repulsive-plaplacian-dirichlet-robin-conditional-curve",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For the one-dimensional p-Laplacian on [0, 1] with Dirichlet condition u(0) = 0, positive repulsive Robin parameter alpha, and nonnegative L^1 potential V, we determine the sharp supremum of the j-th eigenvalue lambda_j(V) when the ground eigenvalue lambda_1(V) = L strictly exceeds the free ground threshold lambda_1(0; alpha, p) (with equality attained at V = 0 at the threshold). A reflected p-sine domination lemma valid across both quadrants of the half-period yields the exact implicit conditional curve L r_*(k; alpha, p, j)^p, proved strictly unattained in L^1_+ yet sharply approached by left step barriers. As L increases, r_* climbs strictly to 2j - 1, giving the unrestricted eigenvalue ratio supremum sup_V (lambda_j(V) / lambda_1(V)) = (2j - 1)^p for every finite alpha >= 0 and a discontinuous jump to j^p at the Dirichlet limit.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "p-Laplacian",
+    "eigenvalue ratios",
+    "Dirichlet-Robin boundary conditions",
+    "Prufer phase",
+    "spectral bounds",
+    "Lean 4"
+  ],
+  "language": "eng"
+}
