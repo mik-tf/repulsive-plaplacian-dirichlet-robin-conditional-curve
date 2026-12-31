@@ -2,7 +2,7 @@
 title: "How Steep Can Higher Tones Climb Above a Fixed Ground State? Nonlinear Strings with a Clamped End, Repulsive Spring, and Nonnegative Stiffness"
 description: "A plain-language introduction to eigenvalue ratio bounds for the nonlinear 1D p-Laplacian on an interval with one clamped end and one spring-loaded repulsive end."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "How steep can higher tones climb?"
 
 **Keywords.** $p$-Laplacian, eigenvalue ratios, vibrating strings, Robin boundary condition, Prüfer phase.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822569](https://doi.org/10.5281/zenodo.25822569). This text is licensed under CC BY 4.0.*
 
 # Fixed at one end, spring-loaded at the other {#sec.spring}
 

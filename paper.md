@@ -2,7 +2,7 @@
 title: "Reflected p-Sine Domination and Sharp Conditional Eigenvalue Ratio Curves for the Repulsive Dirichlet-Robin 1D p-Laplacian with Nonnegative Potentials"
 description: "For the 1D p-Laplacian on the unit interval with Dirichlet left end, positive repulsive Robin parameter, and nonnegative L^1 potential, we determine the sharp supremum of the j-th eigenvalue above the free ground threshold via reflected p-sine domination, proving unattainment above threshold, barrier sharpness, monotonicity, and the Dirichlet jump."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -31,7 +31,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B15, 34L40, 47J10 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822569](https://doi.org/10.5281/zenodo.25822569). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -358,7 +358,7 @@ For the one-dimensional $p$-Laplacian on $[0,1]$ with Dirichlet left boundary co
 
 The release archive contains the Lean 4 proof library and `Challenge.lean` in `lean/`, the 50-digit `mpmath` and IEEE-754 RK4 verification and figure scripts (`code/verify.py`, `code/make_figures.py`, `code/common.py`), the zero-libm C99 rational certifier (`code/certify_plap_dr.c`, `code/build_c99.sh`), archived verification receipts in `results/`, the three figures in `figures/`, and a companion introduction in `intro/intro.md`. `make check` runs the Python suite, `make c99` runs the `-O0 == -O2 == UBSan` and `--selftest` C99 checks, `make figures` regenerates the plots, and `make lean` builds the Lean project.
 
-The code and data are archived at https://github.com/mik-tf/repulsive-plaplacian-dirichlet-robin-conditional-curve; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/repulsive-plaplacian-dirichlet-robin-conditional-curve (DOI: 10.5281/zenodo.25822569).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

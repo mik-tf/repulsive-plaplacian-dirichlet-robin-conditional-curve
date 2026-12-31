@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822569.svg)](https://doi.org/10.5281/zenodo.25822569)
+
+Archived at [doi:10.5281/zenodo.25822569](https://doi.org/10.5281/zenodo.25822569).
 
 Consider the one-dimensional $p$-Laplacian eigenvalue problem on $[0, 1]$ ($p \in (1, \infty)$) with Dirichlet condition $u(0) = 0$, repulsive Robin boundary condition $|u'(1)|^{p-2} u'(1) + \alpha |u(1)|^{p-2} u(1) = 0$ ($\alpha > 0$), and nonnegative potential $V \in L^1_+([0, 1])$. This work determines the sharp conditional supremum of $\lambda_j(V; \alpha, p)$ for every integer $j \ge 2$ at fixed ground eigenvalue $\lambda_1(V; \alpha, p) = L$.
 
@@ -37,7 +41,7 @@ make lean       # builds the Lean 4 formalization on Mathlib v4.36.0
 
 ## Cite as
 
-Michaël Perreault, *Reflected p-Sine Domination and Sharp Conditional Eigenvalue Ratio Curves for the Repulsive Dirichlet-Robin 1D p-Laplacian with Nonnegative Potentials*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Reflected p-Sine Domination and Sharp Conditional Eigenvalue Ratio Curves for the Repulsive Dirichlet-Robin 1D p-Laplacian with Nonnegative Potentials*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
